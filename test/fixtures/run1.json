@@ -1,0 +1,47 @@
+{
+  "suites": [
+    {
+      "title": "login.spec.ts",
+      "file": "login.spec.ts",
+      "specs": [
+        {
+          "title": "stable test",
+          "tests": [
+            {
+              "status": "expected",
+              "projectName": "chromium",
+              "results": [{ "status": "passed", "retry": 0 }]
+            }
+          ]
+        },
+        {
+          "title": "flaky test",
+          "tests": [
+            {
+              "status": "expected",
+              "projectName": "chromium",
+              "results": [{ "status": "passed", "retry": 0 }]
+            }
+          ]
+        }
+      ],
+      "suites": [
+        {
+          "title": "nested describe",
+          "specs": [
+            {
+              "title": "broken test",
+              "tests": [
+                {
+                  "status": "unexpected",
+                  "projectName": "firefox",
+                  "results": [{ "status": "failed", "retry": 0 }]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

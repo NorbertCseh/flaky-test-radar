@@ -1,0 +1,21 @@
+{
+  "name": "flaky-test-radar",
+  "version": "0.1.0",
+  "description": "Rank your test suite by flakiness across CI runs — Playwright JSON reports in, markdown out.",
+  "type": "module",
+  "bin": {
+    "flaky-test-radar": "./src/cli.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT"
+}
